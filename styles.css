@@ -1,0 +1,93 @@
+/* Selector por etiqueta */
+body {
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGNbxcf6xsIKBew4Gpc1Cykydv2wDoF6VNpg&s);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #05063b;
+}
+
+/* Header */
+header {
+    background-color: #03233a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Selector por clase */
+.logo {
+    width: 100px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Secciones */
+section {
+    background: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Lista */
+ol li {
+    margin: 10px 0;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    margin: 5px 0 15px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Pseudo-clase hover */
+button:hover {
+    background-color: #1e90ff;
+    color: white;
+}
+
+/* Botón */
+button {
+    padding: 10px;
+    border: none;
+    background-color: #0a3d62;
+    color: white;
+    cursor: pointer;
+}
+
+/* Pseudo-clase focus */
+input:focus {
+    border-color: #1e90ff;
+    outline: none;
+}
+
+/* Pseudo-elemento before */
+h2::before {
+    content: ">";
+    color: #08043f;
+}
+
+/* Pseudo-elemento after */
+footer p::after {
+    content: " ";
+    color: green;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #0a3d62;
+    color: white;
+}
+
+.datos{
+    background-color: aliceblue;
+}
